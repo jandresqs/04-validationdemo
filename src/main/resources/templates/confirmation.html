@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmation Page</title>
+
+</head>
+
+<body>
+    <h3>Customer Confirmed</h3><br><br>
+    First Name: <span th:text="${customer.firstName}"></span><br><br>
+    Last Name: <span th:text="${customer.lastName}"></span><br><br>
+    Free Passes: <span th:text="${customer.freePasses}"></span><br><br>
+    Postal Code: <span th:text="${customer.postalCode}"></span><br><br>
+    Course Code: <span th:text="${customer.courseCode}"></span><br><br>
+
+</body>
+
+</html>
